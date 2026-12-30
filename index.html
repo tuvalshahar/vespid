@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VESPID — נחיל ננו-רחפנים אוטונומי ללחימה בשטח בנוי</title>
+  <meta name="description" content="נחיל ננו-רחפנים בגודל כיס, נשלף מהווסט וממפה מבנים בתלת-ממד לפני הכניסה. ללא GPS, ללא מפעיל ייעודי, בעלות מתכלה." />
+  <meta name="theme-color" content="#080A0D" />
+  <link rel="icon" href="./assets/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="./assets/brand/png/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="./assets/brand/png/apple-touch-icon.png" />
+  <meta property="og:image" content="./assets/brand/png/vespid-logo-2400.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;500;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/main.css" />
+
+  <script>document.documentElement.classList.add("js");</script>
+  <script src="./config.js"></script>
+</head>
+<body id="top">
+  <div class="grid-bg" aria-hidden="true"></div>
+
+  <!-- ═══════════ NAV ═══════════ -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="wordmark" aria-label="חזרה לראש העמוד">
+        <img class="wordmark__mark" src="./assets/brand/vespid-symbol.svg" alt="" aria-hidden="true" />
+        <span data-brand>[BRAND_NAME]</span>
+      </a>
+
+      <nav class="nav__links" aria-label="ניווט ראשי">
+        <a href="#mission">משימה</a>
+        <a href="#capabilities">יכולות</a>
+        <a href="#flow">איך זה עובד</a>
+        <a href="#specs">מפרט</a>
+      </nav>
+
+      <a href="#contact" class="btn btn--primary btn--sm">בקשת תדריך</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ═══════════ HERO ═══════════ -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero__copy reveal">
+          <div class="badge mono">
+            <span class="dot dot--cyan"></span>
+            AUTONOMOUS URBAN RECONNAISSANCE
+          </div>
+          <h1 class="hero__title">לא נכנסים יותר<br /><span class="accent">בעיוורון.</span></h1>
+          <p class="hero__sub">
+            נחיל ננו-רחפנים בגודל כף יד, נשלף ישירות מהווסט ומשוגר לתוך המבנה.
+            ממפה כל חדר בתלת-ממד ומסמן איומים — לפני שמישהו חוצה את הסף.
+          </p>
+          <div class="hero__ctas">
+            <a href="#demo" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+              צפה בהדגמה
+            </a>
+            <a href="#contact" class="btn btn--ghost">צור קשר לפרטים</a>
+          </div>
+          <ul class="hero__tags mono" aria-label="מאפייני מערכת">
+            <li>GPS-DENIED</li>
+            <li>SWARM ×N</li>
+            <li>3D LiDAR</li>
+            <li>DEPLOY &lt; 10s</li>
+          </ul>
+        </div>
+
+        <!-- Demo video -->
+        <div class="feed reveal" id="demo">
+          <div class="feed__bar mono">
+            <span><span class="dot dot--alert pulse"></span> REC · MISSION DEMO</span>
+            <span class="feed__meta">FEED 01 · 00:48 · <span class="ltr">16:9</span></span>
+          </div>
+          <div class="feed__frame brackets">
+            <video id="demoVideo" class="feed__video" controls playsinline preload="metadata"></video>
+            <div class="feed__fallback" id="videoFallback" hidden>
+              <div class="feed__fallback-inner">
+                <div class="mono feed__fallback-code">SIGNAL STANDBY</div>
+                <p>סרטון ההדגמה יעלה בקרוב</p>
+              </div>
+            </div>
+            <div class="hud mono" aria-hidden="true">
+              <span class="hud__tl">SWARM TELEMETRY: ACTIVE</span>
+              <span class="hud__tr">NAV: GPS-DENIED</span>
+              <span class="hud__bl">UNITS 04/04</span>
+              <span class="hud__br">LiDAR ◉ LIVE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 01 PROBLEM ═══════════ -->
+    <section class="section" id="mission">
+      <div class="container problem">
+        <div class="problem__copy reveal">
+          <div class="index"><span class="index__n mono">// 01.</span> האתגר המבצעי</div>
+          <h2 class="section__title">הרגע הקטלני ביותר בלחימה עירונית:<br /><span class="threat">המעבר בדלת.</span></h2>
+          <p class="lead">
+            מאחורי כל פתח עלולים להמתין מארב, מחבל חמוש או מטען נפץ. היום, הכוח נכנס לחדר בלי לדעת מה מחכה לו.
+          </p>
+          <p class="muted">
+            רחפני הסיור הקיימים לא נבנו לרמת הכיתה. הם מגיעים במזוודות, דורשים מפעיל ייעודי ועולים עשרות אלפי דולרים ליחידה — אז אף אחד לא מסכן אותם בתוך מבנה.
+          </p>
+        </div>
+
+        <div class="problem__visual reveal">
+          <figure class="photo brackets">
+            <img src="./assets/img/problem-entry.jpg" alt="כוח רגלי ממתין בכניסה למבנה הרוס" loading="lazy" />
+            <figcaption class="photo__tag mono"><span class="dot dot--alert"></span> ENTRY POINT · STATUS: UNKNOWN</figcaption>
+          </figure>
+        </div>
+
+        <ul class="gap-list reveal">
+          <li class="gap">
+            <span class="gap__k mono">01 / גודל</span>
+            <span class="gap__v">גדולים מדי</span>
+            <span class="gap__d">מזוודה ייעודית, לא חלק מציוד הלוחם.</span>
+          </li>
+          <li class="gap">
+            <span class="gap__k mono">02 / עלות</span>
+            <span class="gap__v">יקרים מדי</span>
+            <span class="gap__d"><span class="ltr mono">$50K+</span> ליחידה. אובדן אחד = אובדן היכולת.</span>
+          </li>
+          <li class="gap">
+            <span class="gap__k mono">03 / זמן</span>
+            <span class="gap__v">איטיים מדי</span>
+            <span class="gap__d">רחפן בודד, חדר אחרי חדר, מפעיל אחד.</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ═══════════ 02 CAPABILITIES ═══════════ -->
+    <section class="section section--alt" id="capabilities">
+      <div class="container">
+        <header class="section__head reveal">
+          <div class="index"><span class="index__n mono">// 02.</span> יכולות</div>
+          <h2 class="section__title">נבנה לכיתה. לא למעבדה.</h2>
+        </header>
+
+        <div class="cards">
+          <article class="card brackets reveal">
+            <div class="card__top">
+              <svg class="card__icon" viewBox="0 0 32 32" aria-hidden="true"><rect x="7" y="9" width="18" height="18" rx="2"/><path d="M11 9V6h10v3M11 15h10"/></svg>
+              <span class="mono card__id">CAP-01</span>
+            </div>
+            <h3>בגודל כיס</h3>
+            <p>נחיל שלם בפאוץ' אחד על הווסט. בלי מזוודות, בלי מפעיל ייעודי — כל לוחם נושא יכולת סיור.</p>
+            <div class="card__stat mono">FORM ≈ <span class="ltr">10cm</span></div>
+          </article>
+
+          <article class="card brackets reveal">
+            <div class="card__top">
+              <svg class="card__icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10"/><path d="M16 10v12M19.5 12.5h-5a2 2 0 0 0 0 4h3a2 2 0 0 1 0 4h-5"/></svg>
+              <span class="mono card__id">CAP-02</span>
+            </div>
+            <h3>כלכלה מתכלה</h3>
+            <p>ננו-רחפנים בעלות נמוכה, מתוכננים לפריסה המונית. מאבדים רחפן — לא מאבדים את המשימה.</p>
+            <div class="card__stat mono">UNIT COST: ATTRITABLE</div>
+          </article>
+
+          <article class="card brackets reveal">
+            <div class="card__top">
+              <svg class="card__icon" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="2.5"/><circle cx="6" cy="7" r="2"/><circle cx="26" cy="7" r="2"/><circle cx="6" cy="25" r="2"/><circle cx="26" cy="25" r="2"/><path d="M14 14 7.5 8.5M18 14l6.5-5.5M14 18l-6.5 5.5M18 18l6.5 5.5"/></svg>
+              <span class="mono card__id">CAP-03</span>
+            </div>
+            <h3>התפזרות נחיל אוטונומית</h3>
+            <p>מספר רחפנים מתפצלים במקביל לחדרים נפרדים. ניווט פנים-מבני עצמאי — ללא GPS וללא טייס.</p>
+            <div class="card__stat mono">NAV: GPS-DENIED</div>
+          </article>
+
+          <article class="card card--threat brackets reveal">
+            <div class="card__top">
+              <svg class="card__icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 22 16 28l12-6M4 16l12 6 12-6M16 4 4 10l12 6 12-6z"/></svg>
+              <span class="mono card__id">CAP-04</span>
+            </div>
+            <h3>LiDAR תלת-ממדי וזיהוי איומים</h3>
+            <p>שרטוט מבנה חי בזמן אמת, עם התראה על חמושים ומטענים — ישירות לטאבלט המוקשח בחוץ.</p>
+            <div class="card__stat mono"><span class="dot dot--alert"></span> THREAT AI: ARMED</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════ 03 FLOW ═══════════ -->
+    <section class="section" id="flow">
+      <div class="container">
+        <header class="section__head reveal">
+          <div class="index"><span class="index__n mono">// 03.</span> רצף מבצעי</div>
+          <h2 class="section__title">מהפאוץ' לתמונת מצב. בשניות.</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="step reveal">
+            <div class="step__media"><img src="./assets/img/step-draw.jpg" alt="לוחם שולף ננו-רחפן מהווסט" loading="lazy" /></div>
+            <div class="step__num mono">01</div>
+            <h3>שליפה</h3>
+            <p>הננו-רחפנים נשלפים ישירות מפאוץ' סטנדרטי בווסט.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__media"><img src="./assets/img/poster-launch.jpg" alt="שיגור נחיל לתוך פתח המבנה" loading="lazy" /></div>
+            <div class="step__num mono">02</div>
+            <h3>שיגור</h3>
+            <p>הנחיל משוגר לתוך הפתח בפחות מ-<span class="mono">10</span> שניות.</p>
+          </li>
+          <li class="step reveal">
+            <div class="step__media"><img src="./assets/img/step-scan.jpg" alt="רחפנים סורקים חדר חשוך" loading="lazy" /></div>
+            <div class="step__num mono">03</div>
+            <h3>התפזרות וסריקה</h3>
+            <p>הרחפנים מתפצלים, ממפים חדרים חשוכים ומאתרים איומים נסתרים.</p>
+          </li>
+          <li class="step step--final reveal">
+            <div class="step__media"><img src="./assets/img/step-act.jpg" alt="מפת LiDAR תלת-ממדית עם סימון איום על טאבלט" loading="lazy" /></div>
+            <div class="step__num mono">04</div>
+            <h3>פעולה בוודאות</h3>
+            <p>הכוח מקבל מפת LiDAR חיה ומיקום האיום על הטאבלט — לפני הכניסה.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ═══════════ 04 SPECS ═══════════ -->
+    <section class="section section--alt" id="specs">
+      <div class="container">
+        <header class="section__head reveal">
+          <div class="index"><span class="index__n mono">// 04.</span> מפרט מערכת</div>
+          <h2 class="section__title">נתונים. לא הבטחות.</h2>
+        </header>
+
+        <dl class="specs reveal">
+          <div class="spec">
+            <dt class="mono">FORM FACTOR</dt>
+            <dd class="spec__v mono">~10cm</dd>
+            <dd class="spec__d">בגודל כף יד</dd>
+          </div>
+          <div class="spec">
+            <dt class="mono">DEPLOYMENT</dt>
+            <dd class="spec__v mono">&lt; 10s</dd>
+            <dd class="spec__d">מהפאוץ' לאוויר</dd>
+          </div>
+          <div class="spec">
+            <dt class="mono">NAVIGATION</dt>
+            <dd class="spec__v mono">GPS-DENIED</dd>
+            <dd class="spec__d">ניווט אוטונומי מלא</dd>
+          </div>
+          <div class="spec">
+            <dt class="mono">SENSORS</dt>
+            <dd class="spec__v mono">3D LiDAR + AI</dd>
+            <dd class="spec__d">מיפוי וזיהוי איומים</dd>
+          </div>
+          <div class="spec">
+            <dt class="mono">UNIT ECONOMICS</dt>
+            <dd class="spec__v mono">ATTRITABLE</dd>
+            <dd class="spec__d">עלות נמוכה, פריסה המונית</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ═══════════ 05 CONTACT ═══════════ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact brackets reveal">
+          <div class="index"><span class="index__n mono">// 05.</span> תדריכים ופיילוטים</div>
+          <h2 class="section__title">מוכנים לראות את זה בשטח?</h2>
+          <p class="lead">
+            אנו פותחים שיתופי פעולה עם גורמי ביטחון, יחידות מבצעיות ושותפים תעשייתיים לתדריכים ולפיילוטים.
+          </p>
+
+          <div class="contact__email mono ltr" data-email>contact.vespid@gmail.com</div>
+
+          <div class="contact__ctas">
+            <a class="btn btn--primary" id="mailtoBtn" href="#">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg>
+              שלח מייל
+            </a>
+            <button class="btn btn--ghost" id="copyBtn" type="button">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" d="M9 9h11v11H9zM5 15H4V4h11v1"/></svg>
+              <span id="copyLabel">העתק כתובת</span>
+            </button>
+          </div>
+          <div class="sr-only" aria-live="polite" id="copyStatus"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══════════ FOOTER ═══════════ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="wordmark wordmark--sm">
+        <img class="wordmark__mark" src="./assets/brand/vespid-symbol.svg" alt="" aria-hidden="true" />
+        <span data-brand>[BRAND_NAME]</span>
+      </div>
+      <p class="footer__mission">מודיעין לפני כניסה. לכל לוחם.</p>
+      <p class="footer__copy mono">© <span id="year"></span> <span data-brand>[BRAND_NAME]</span></p>
+    </div>
+  </footer>
+
+  <script src="./scripts/main.js"></script>
+</body>
+</html>

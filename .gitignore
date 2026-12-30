@@ -1,0 +1,9 @@
+# Only the website itself is published.
+# Source material and working files stay local.
+.DS_Store
+.enchante-attachments/
+videos/
+tools/
+Gemini_Generated_Image_*.jpeg
+*.webp
+crazyflie_*.jpg

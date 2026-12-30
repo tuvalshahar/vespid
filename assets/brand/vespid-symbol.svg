@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-192 -4 384 290" role="img" aria-label="VESPID">
+  <title>VESPID</title>
+  <g>
+    <mask id="s-cut" maskUnits="userSpaceOnUse" x="-200" y="-10" width="400" height="300"><rect x="-200" y="-10" width="400" height="300" fill="#fff"/><line x1="118.0" y1="70.0" x2="42.0" y2="96.5" stroke="#000" stroke-width="5"/><line x1="118.0" y1="70.0" x2="139.0" y2="31.0" stroke="#000" stroke-width="5"/><line x1="118.0" y1="70.0" x2="158.0" y2="87.0" stroke="#000" stroke-width="5"/><circle cx="118.0" cy="70.0" r="13" fill="#000"/><circle cx="118.0" cy="70.0" r="7.5" fill="#fff"/><line x1="93.5" y1="142.5" x2="38.5" y2="121.0" stroke="#000" stroke-width="5"/><line x1="93.5" y1="142.5" x2="121.0" y2="128.0" stroke="#000" stroke-width="5"/><line x1="93.5" y1="142.5" x2="108.0" y2="171.0" stroke="#000" stroke-width="5"/><circle cx="93.5" cy="142.5" r="13" fill="#000"/><circle cx="93.5" cy="142.5" r="7.5" fill="#fff"/><line x1="-118.0" y1="70.0" x2="-42.0" y2="96.5" stroke="#000" stroke-width="5"/><line x1="-118.0" y1="70.0" x2="-139.0" y2="31.0" stroke="#000" stroke-width="5"/><line x1="-118.0" y1="70.0" x2="-158.0" y2="87.0" stroke="#000" stroke-width="5"/><circle cx="-118.0" cy="70.0" r="13" fill="#000"/><circle cx="-118.0" cy="70.0" r="7.5" fill="#fff"/><line x1="-93.5" y1="142.5" x2="-38.5" y2="121.0" stroke="#000" stroke-width="5"/><line x1="-93.5" y1="142.5" x2="-121.0" y2="128.0" stroke="#000" stroke-width="5"/><line x1="-93.5" y1="142.5" x2="-108.0" y2="171.0" stroke="#000" stroke-width="5"/><circle cx="-93.5" cy="142.5" r="13" fill="#000"/><circle cx="-93.5" cy="142.5" r="7.5" fill="#fff"/></mask>
+    <g fill="#22D3EE">
+      <polygon points="0.0,29.0 19.0,35.0 37.0,52.0 25.0,75.0 0.0,69.0 -25.0,75.0 -37.0,52.0 -19.0,35.0"/>
+      <polygon points="0.0,78.0 23.5,84.0 33.5,92.0 33.5,118.0 21.0,139.0 0.0,149.0 -21.0,139.0 -33.5,118.0 -33.5,92.0 -23.5,84.0"/>
+      <polygon points="0.0,159.0 23.5,150.5 34.5,170.5 0.0,183.0 -34.5,170.5 -23.5,150.5"/>
+      <polygon points="0.0,195.5 41.0,183.5 41.0,205.5 0.0,218.0 -41.0,205.5 -41.0,183.5"/>
+      <polygon points="0.0,231.0 38.5,218.0 31.0,240.5 0.0,250.5 -31.0,240.5 -38.5,218.0"/>
+      <polygon points="0.0,263.0 23.5,254.0 0.0,282.0 -23.5,254.0"/>
+      <g mask="url(#s-cut)">
+        <polygon points="42.0,86.0 140.0,30.0 184.0,38.0 165.0,82.0 150.0,90.0 122.0,106.0 42.0,107.0"/>
+        <polygon points="41.0,114.0 118.0,126.0 125.0,130.0 144.0,157.0 116.0,171.0 101.0,170.0 36.0,128.0"/>
+        <polygon points="-42.0,86.0 -140.0,30.0 -184.0,38.0 -165.0,82.0 -150.0,90.0 -122.0,106.0 -42.0,107.0"/>
+        <polygon points="-41.0,114.0 -118.0,126.0 -125.0,130.0 -144.0,157.0 -116.0,171.0 -101.0,170.0 -36.0,128.0"/>
+      </g>
+    </g>
+    <polyline points="18.0,38.0 24.0,15.0 52.0,3.0" fill="none" stroke="#22D3EE" stroke-width="5" stroke-linecap="square"/>
+    <polyline points="-18.0,38.0 -24.0,15.0 -52.0,3.0" fill="none" stroke="#22D3EE" stroke-width="5" stroke-linecap="square"/>
+  </g>
+</svg>
