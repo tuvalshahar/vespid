@@ -481,7 +481,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .contact { overflow: hidden; isolation: isolate; }
 .contact::before {
   content: ""; position: absolute; z-index: -1; pointer-events: none;
-  width: 520px; aspect-ratio: 384 / 290; inset-inline-start: -120px; bottom: -90px;
-  background: url("../assets/brand/vespid-symbol-outline.svg") center / contain no-repeat;
+  width: 420px; aspect-ratio: 780 / 1128; inset-inline-start: -60px; bottom: -160px;
+  background: url("../assets/brand/terrais-symbol-outline.svg") center / contain no-repeat;
   opacity: .07;
 }

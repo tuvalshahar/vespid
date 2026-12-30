@@ -6,7 +6,7 @@
  * is filled automatically from these values on page load.
  */
 window.SITE_CONFIG = {
-  BRAND_NAME: "VESPID",
+  BRAND_NAME: "TERRAIS",
   CONTACT_EMAIL: "contact.vespid@gmail.com",
 
   // 45-second MVP demo video (relative to index.html)
