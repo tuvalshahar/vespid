@@ -7,7 +7,7 @@
  */
 window.SITE_CONFIG = {
   BRAND_NAME: "TERRAIS",
-  CONTACT_EMAIL: "contact.vespid@gmail.com",
+  CONTACT_EMAIL: "contact.terrais@gmail.com",
 
   // 45-second MVP demo video (relative to index.html)
   DEMO_VIDEO_SRC: "./assets/demo.mp4",
